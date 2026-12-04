@@ -17,7 +17,7 @@ padding: 1em
 # Edit the markdown on in this file to describe your collection
 # Look in _includes/feature for options to easily add features to the page
 ---
-Disclaimer: Whole-slide imagery is compressed from original resolution for display on this website. Images downloaded directly from this collection are for educational purposes only. Quantitative Image Analysis should be performed on the original, highest resolution, image.
+Disclaimer: Whole-slide imagery is compressed from original resolution for display on this website. Images downloaded directly from this collection are for educational purposes only. Quantitative Image Analysis should be performed on the original, highest resolution, image. For example, some displayed images may be altered by 50/100 jpeg compression. This will preserve the original resolution (micron/pixel), but other information in the image will be lost to lossy compression.
 
 Contact Sean Glasshoff or authors of related materials for un-compressed files.
 
