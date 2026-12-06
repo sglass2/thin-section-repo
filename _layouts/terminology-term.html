@@ -24,9 +24,20 @@ layout: default
 <div class="list-group mb-4">
 {%- for m in modifiers -%}
 {%- capture browse_query -%}
+?{%- assign search_index = 0 -%}
 {%- for r in m.items -%}
-{%- if forloop.first -%}?{%- else -%}&amp;{%- endif -%}
-f{{ forloop.index0 }}={{ page.field | url_encode }}&amp;b{{ forloop.index0 }}={% if forloop.first %}AND{% else %}OR{% endif %}&amp;v{{ forloop.index0 }}={{ r.value | strip | url_encode }}
+{%- if page.field == "microstructure" -%}
+{%- unless search_index == 0 -%}&amp;{%- endunless -%}f{{ search_index }}={{ page.field | url_encode }}&amp;b{{ search_index }}=AND&amp;v{{ search_index }}={{ r.value | strip | url_encode }}
+{%- assign search_index = search_index | plus: 1 -%}
+&amp;f{{ search_index }}=intrapedal_structure&amp;b{{ search_index }}=OR&amp;v{{ search_index }}={{ r.value | strip | url_encode }}
+{%- assign search_index = search_index | plus: 1 -%}
+{%- elsif page.field == "c/f distribution pattern" -%}
+{%- unless search_index == 0 -%}&amp;{%- endunless -%}f{{ search_index }}=related_distribution_pattern&amp;b{{ search_index }}={% if search_index == 0 %}AND{% else %}OR{% endif %}&amp;v{{ search_index }}={{ r.value | strip | url_encode }}
+{%- assign search_index = search_index | plus: 1 -%}
+{%- else -%}
+{%- unless search_index == 0 -%}&amp;{%- endunless -%}f{{ search_index }}={{ page.field | url_encode }}&amp;b{{ search_index }}={% if search_index == 0 %}AND{% else %}OR{% endif %}&amp;v{{ search_index }}={{ r.value | strip | url_encode }}
+{%- assign search_index = search_index | plus: 1 -%}
+{%- endif -%}
 {%- endfor -%}
 {%- endcapture %}
 <a class="list-group-item list-group-item-action" href="{{ '/browse.html' | relative_url }}{{ browse_query }}">
