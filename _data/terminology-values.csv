@@ -62,3 +62,41 @@ pedofeatures,fine hematite concretions,Concretions,Fine hematite
 pedofeatures,mixed oxide/hydroxide fecal pellets,Excrements,Mixed oxide/hydroxide fecal pellets
 pedofeatures,iron depleted matrix,Depletions,Iron (depleted matrix)
 pedofeatures,sand lense,Lenses,Sand
+b-fabric,crystallitic,Crystallitic,
+b-fabric,grano-porostriated,Mixed,
+b-fabric,granoporostriated,Mixed,
+b-fabric,granostriated,Granostriated,
+b-fabric,mosaic speckled,Mosaic Speckled,
+b-fabric,porogranostriated,Mixed,
+b-fabric,random striated,Random Striated,
+b-fabric,stipple speckled,Stipple Speckled,
+b-fabric,undifferentiated,Undifferentiated,
+microstructure,Apedal,Apedal,
+microstructure,GR,Granular,
+microstructure,PL,Platy,
+microstructure,SBK,SBK,
+microstructure,bridged grain,Bridged Grain,
+microstructure,chamber,Chamber,
+microstructure,channel,Channel,
+microstructure,compact grain,Single Grain,
+microstructure,crumb,Crumb,
+microstructure,intergrain channel,Single Grain,
+microstructure,intergrain microaggregate,Intergrain Microaggregate,
+microstructure,pellicular grain,Pellicular Grain,
+microstructure,single grain,Single Grain,
+microstructure,spongy,Spongy,
+microstructure,vughy,Vughy,
+c/f distribution pattern,chitoenaulic,Enaulic,Chito-
+c/f distribution pattern,chitogefuric,Gefuric,Chito-
+c/f distribution pattern,close fine enaulic,Enaulic,"Close, fine"
+c/f distribution pattern,close porphyric,Porphyric,Close 
+c/f distribution pattern,close prophyric,Porphyric,Close 
+c/f distribution pattern,close to double-spaced porphyric,Porphyric,
+c/f distribution pattern,coarse monic,Monic,Coarse
+c/f distribution pattern,double spaced porphyric,Porphyric,Double-Spaced
+c/f distribution pattern,enaulic,Enaulic,
+c/f distribution pattern,gefuric,Gefuric,
+c/f distribution pattern,single spaced equal enaulic,Enaulic,"Single-spcaed, equal"
+c/f distribution pattern,single spaced fine enaulic,Enaulic,"Single-spcaed, equal"
+c/f distribution pattern,single spaced porphyric,Porphyric,Single-spcaed
+c/f distribution pattern,single-spaced porphyric,Porphyric,Single-spcaed

@@ -17,14 +17,18 @@ padding: 1em
 # Edit the markdown on in this file to describe your collection
 # Look in _includes/feature for options to easily add features to the page
 ---
-Disclaimer: Whole-slide imagery is compressed from original resolution for display on this website. Images downloaded directly from this collection are for educational purposes only. Quantitative Image Analysis should be performed on the original, highest resolution, image. For example, some displayed images may be altered by 50/100 jpeg compression. This will preserve the original resolution (micron/pixel), but other information in the image will be lost to lossy compression.
+## Disclaimer: 
 
-Contact Sean Glasshoff or authors of related materials for un-compressed files.
+Whole-slide imagery is compressed from original resolution for display on this website. Images downloaded directly from this collection are for educational purposes only. Quantitative Image Analysis should be performed on the original, highest resolution, image. For example, some displayed images may be altered by jpeg compression. This will preserve the original resolution (micron/pixel), but other information in the image will be affected by lossy compression.
 
-Note - Add links to types of scanners, microscopes, and cameras used for collection pictures. Including the ImageJ compression script might be beneficial, especially with a tutorial
+Contact Sean Glasshoff or authors of related materials for unaltered images.
+
+*Note to self - Add links to types of scanners, microscopes, and cameras used for collection pictures. Including the ImageJ compression script might be beneficial, especially with a tutorial
 
 ## About this Collection
+This collection was inspired by the establishment of the International Union of Soil Science (IUSS), Digital Soil Thin Section Collections (DSTSC) working group, and is made possible through the Iowa State Digital Inquiry Fellowship. The creation of this collection is in line with the DSTSC goal to establish open-access FAIR (Findability, Accessability, Interoperability, Reuse) repositories of soil thin section collections. More information on these initiatives, contributions, and future additions to the collection are available below. 
 
+Contact Sean Glasshoff (sglass@iastate.edu) for more information.
 
 ## Future Additions
 - USDA Soil Structure Project: 100+ Samples from 25 Sites.
@@ -34,7 +38,6 @@ Note - Add links to types of scanners, microscopes, and cameras used for collect
     - Fragipans: NY, KY, AL, MS, WI, TN
     - Salt-affected Soils: SD
     - Additional Sites: UT, OR, CA
-- Marshall Co. Iowa Study (M.S. Thesis of Munsuk Shin Yoo).
 - Characterization of agricultural sites and faunal activity from France Loess sites.
 - Prairie Structure Project .
 - Organic Matter Characterization from Hardin Co. Iowa.
@@ -42,7 +45,6 @@ Note - Add links to types of scanners, microscopes, and cameras used for collect
 - Deep Tillage effect on corn yields from strip-mine land.
 - Wildfire affected soils from CA (from Texas Tech).
 - Urban Soils from Los Angeles (from Texas Tech).
-- Searchable teaching set of micromorphological features.
 
 ## IUSS Digital Soil Thin Section Collections (DSTSC) working group
 There has been growing interest in the preservation and digitization of thin-section
