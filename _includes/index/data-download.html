@@ -14,9 +14,10 @@
 <div class="card mb-3">
     <div class="card-body">
         <{{ include.heading_level | default: 'h2' | strip }} class="card-title h5">Collection as Data</{{ include.heading_level | default: 'h2' | strip }}>
-        <p><small>Download this collection's metadata in a variety of reusable formats.</small></p>
+        <p><small>Download site-level or section-level metadata.</small></p>
         <p class="card-text text-center">
-            <a class="btn btn-sm btn-secondary m-1" href="{{ '/assets/data/metadata.csv' | relative_url }}" download>Metadata CSV</a>
+            <a class="btn btn-sm btn-secondary m-1" href="{{ '/assets/data/site-metadata.csv' | relative_url }}" download>Site Metadata</a>
+            <a class="btn btn-sm btn-secondary m-1" href="{{ '/assets/data/section-metadata.csv' | relative_url }}" download>Section Metadata</a>
             <a class="btn btn-sm btn-secondary m-1" href="{{ site.source-code }}" rel="noopener">Source Code</a>
         </p>
     </div>

@@ -127,19 +127,19 @@
             "profile": "data-resource"
         },{% endif %}
         {
-            "name": "metadata-csv",
-            "path": "metadata.csv",
-            "title": "{{ site.title | escape }} full metadata in csv",
-            "description": "Complete metadata export for {{ site.title | escape }} objects.",
+            "name": "site-metadata-csv",
+            "path": "site-metadata.csv",
+            "title": "{{ site.title | escape }} site metadata",
+            "description": "Site-level metadata records for {{ site.title | escape }}.",
             "format":"csv",
             "profile":"data-resource"
         },
         {
-            "name": "metadata-json",
-            "path": "metadata.json",
-            "title": "{{ site.title | escape }} full metadata in json",
-            "description": "Complete metadata export for {{ site.title | escape }} objects.",
-            "format":"json",
+            "name": "section-metadata-csv",
+            "path": "section-metadata.csv",
+            "title": "{{ site.title | escape }} section metadata",
+            "description": "Soil section metadata records for {{ site.title | escape }}.",
+            "format":"csv",
             "profile":"data-resource"
         }
     ]
